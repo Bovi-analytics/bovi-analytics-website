@@ -51,6 +51,10 @@ We use different ways to communicate, directly and indirectly. I (Miel) don’t 
 
 I have been using several tools in the past, such as JIRA. Right now I’m using the Planner tool within the Office365 suite from Microsoft which is available for all Cornell personel and students via <https://portal.office.com> . There you can create a planner for a project using e.g. KanBan project management. I like it that you can link it to a Teams project channel.
 
+## Bovi-Analyticstemplate
+
+- [Bovi-Analytics Slide Template](https://cornellprod.sharepoint.com/:p:/r/sites/Bovi-Analytics/_layouts/15/Doc.aspx?sourcedoc=%7B54F84760-C376-4719-95BB-EC38340A483E%7D&file=Bovi-Analytics%20Template%20Guide.pptx&action=edit&mobileredirect=true)
+
 ## Computational languages
 
 The team uses multiple languages but the most popular once are:
