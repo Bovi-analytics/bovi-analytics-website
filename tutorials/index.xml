@@ -9,7 +9,7 @@
 <link>https://github.com/Bovi-analytics/bovi-analytics-website/tutorials/</link>
 <atom:link href="https://github.com/Bovi-analytics/bovi-analytics-website/tutorials/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
-<generator>quarto-1.10.19</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Mon, 11 Jan 2027 00:00:00 GMT</lastBuildDate>
 <item>
   <title>
@@ -1238,6 +1238,12 @@ font-style: inherit;">display</span>(data_set)</span></code></pre></div></div>
 <section id="project-management" class="level2">
 <h2 class="anchored" data-anchor-id="project-management">Project management</h2>
 <p>I have been using several tools in the past, such as JIRA. Right now I’m using the Planner tool within the Office365 suite from Microsoft which is available for all Cornell personel and students via <a href="https://portal.office.com" class="uri">https://portal.office.com</a> . There you can create a planner for a project using e.g.&nbsp;KanBan project management. I like it that you can link it to a Teams project channel.</p>
+</section>
+<section id="bovi-analyticstemplate" class="level2">
+<h2 class="anchored" data-anchor-id="bovi-analyticstemplate">Bovi-Analyticstemplate</h2>
+<ul>
+<li><a href="https://cornellprod.sharepoint.com/:p:/r/sites/Bovi-Analytics/_layouts/15/Doc.aspx?sourcedoc=%7B54F84760-C376-4719-95BB-EC38340A483E%7D&amp;file=Bovi-Analytics%20Template%20Guide.pptx&amp;action=edit&amp;mobileredirect=true">Bovi-Analytics Slide Template</a></li>
+</ul>
 </section>
 <section id="computational-languages" class="level2">
 <h2 class="anchored" data-anchor-id="computational-languages">Computational languages</h2>

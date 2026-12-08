@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -41,14 +41,15 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-da6801bb47887cffec19aab6b5fb5c7d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-204e14f15910316c170267f8d0a55226.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-ed71969ea5b1146e202b7bf748d758f2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-2dc40450981b436f221d37e866015664.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -100,12 +101,6 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -140,19 +135,18 @@ window.Quarto = {
 
 <link rel="alternate" type="application/rss+xml" title="Bovi-Analytics" href="index.xml" data-external="1"></head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Bovi-Analytics</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -228,6 +222,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -238,7 +233,7 @@ window.Quarto = {
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
     <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(16)</span></div><div class="category" data-category="QmVzdCUyMHByYWN0aWNl">Best practice <span class="quarto-category-count">(4)</span></div><div class="category" data-category="YmVzdCUyMHByYWN0aWNlcw==">best practices <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RGF0YWJyaWNrcw==">Databricks <span class="quarto-category-count">(2)</span></div><div class="category" data-category="R2l0SHVi">GitHub <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SW50ZXJuc2hpcA==">Internship <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHl0aG9u">Python <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(3)</span></div><div class="category" data-category="U2NhbGE=">Scala <span class="quarto-category-count">(2)</span></div><div class="category" data-category="U2xhY2s=">Slack <span class="quarto-category-count">(3)</span></div><div class="category" data-category="WmVub2Rv">Zenodo <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
+<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -291,50 +286,51 @@ window.Quarto = {
     </div>
 </div>
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1799625600000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="385">
-<div class="thumbnail"><a href="../tutorials/tools.html" class="no-external">
+<div class="quarto-post image-right" data-index="0" data-listing-date-sort="1799625600000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="385">
+<div class="thumbnail"><a href="../tutorials/tools.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/tools.html" class="no-external">Commonly used tools</a>
+<a href="../tutorials/tools.html" class="no-external-icon">Commonly used tools</a>
 </h3>
 <div class="listing-subtitle">
-<a href="../tutorials/tools.html" class="no-external">Which tools are commony used by collaborators</a>
+<a href="../tutorials/tools.html" class="no-external-icon">Which tools are commony used by collaborators</a>
 </div>
-<div class="delink listing-description"><a href="../tutorials/tools.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/tools.html" class="no-external-icon">
 Which tools are commony used by collaborators
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/tools.html" class="no-external">
+<a href="../tutorials/tools.html" class="no-external-icon">
 <div class="listing-date">
 Jan 11, 2027
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1768521600000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="633">
-<div class="thumbnail"><a href="../tutorials/teams-to-azure-blob.html" class="no-external">
+<div class="quarto-post image-right" data-index="1" data-listing-date-sort="1768521600000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="633">
+<div class="thumbnail"><a href="../tutorials/teams-to-azure-blob.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/teams-to-azure-blob.html" class="no-external">Teams → Azure Blob (Logic Apps)</a>
+<a href="../tutorials/teams-to-azure-blob.html" class="no-external-icon">Teams → Azure Blob (Logic Apps)</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/teams-to-azure-blob.html" class="no-external"></a>
-</div>
-<div class="delink listing-description"><a href="../tutorials/teams-to-azure-blob.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/teams-to-azure-blob.html" class="no-external-icon">
 <strong>Pros</strong> - Easiest to build - Works directly with SharePoint (Teams files) and Azure Blob
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/teams-to-azure-blob.html" class="no-external">
+<a href="../tutorials/teams-to-azure-blob.html" class="no-external-icon">
 <div class="listing-date">
 Jan 16, 2026
 </div>
@@ -344,134 +340,127 @@ Puchun Niu
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1754784000000" data-listing-file-modified-sort="1792613336509" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2625">
-<div class="thumbnail"><a href="../tutorials/arxiv_tutorial.html" class="no-external">
+<div class="quarto-post image-right" data-index="2" data-listing-date-sort="1754784000000" data-listing-file-modified-sort="1796749797873" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="14" data-listing-word-count-sort="2625">
+<div class="thumbnail"><a href="../tutorials/arxiv_tutorial.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="tutorials/images/arxiv-01-homepage.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/arxiv_tutorial.html" class="no-external">How to Submit Papers to arXiv: A Step-by-Step Guide</a>
+<a href="../tutorials/arxiv_tutorial.html" class="no-external-icon">How to Submit Papers to arXiv: A Step-by-Step Guide</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/arxiv_tutorial.html" class="no-external"></a>
-</div>
-<div class="delink listing-description"><a href="../tutorials/arxiv_tutorial.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/arxiv_tutorial.html" class="no-external-icon">
 arXiv is a free distribution service and open-access archive for scholarly articles in various fields including physics, mathematics, computer science, and more. This…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/arxiv_tutorial.html" class="no-external">
+<a href="../tutorials/arxiv_tutorial.html" class="no-external-icon">
 <div class="listing-date">
 Aug 10, 2025
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="U2xhY2s=" data-listing-date-sort="1753401600000" data-listing-file-modified-sort="1792613336510" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="394">
-<div class="thumbnail"><a href="../tutorials/databricks-secrets.html" class="no-external">
+<div class="quarto-post image-right" data-index="3" data-categories="U2xhY2s=" data-listing-date-sort="1753401600000" data-listing-file-modified-sort="1796749797874" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="394">
+<div class="thumbnail"><a href="../tutorials/databricks-secrets.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/databricks-secrets.html" class="no-external">Storing and Accessing Secrets in Azure Key Vault</a>
+<a href="../tutorials/databricks-secrets.html" class="no-external-icon">Storing and Accessing Secrets in Azure Key Vault</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/databricks-secrets.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('U2xhY2s='); return false;">Slack</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/databricks-secrets.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/databricks-secrets.html" class="no-external-icon">
 Before accessing the secret in Databricks, make sure to:
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/databricks-secrets.html" class="no-external">
+<a href="../tutorials/databricks-secrets.html" class="no-external-icon">
 <div class="listing-date">
 Jul 25, 2025
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="SW50ZXJuc2hpcA==" data-listing-date-sort="1735689600000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="242">
-<div class="thumbnail"><a href="../tutorials/internship.html" class="no-external">
+<div class="quarto-post image-right" data-index="4" data-categories="SW50ZXJuc2hpcA==" data-listing-date-sort="1735689600000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="242">
+<div class="thumbnail"><a href="../tutorials/internship.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/internship.html" class="no-external">Getting an internship at the Bovi-Analytics Lab</a>
+<a href="../tutorials/internship.html" class="no-external-icon">Getting an internship at the Bovi-Analytics Lab</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/internship.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('SW50ZXJuc2hpcA=='); return false;">Internship</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/internship.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/internship.html" class="no-external-icon">
 In order to apply for an internship at the Bovi-Analytics lab please fill in this template. It should at least contain the headers mentioned below.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/internship.html" class="no-external">
+<a href="../tutorials/internship.html" class="no-external-icon">
 <div class="listing-date">
 Jan 1, 2025
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="YmVzdCUyMHByYWN0aWNlcw==" data-listing-date-sort="1730505600000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="471">
-<div class="thumbnail"><a href="../tutorials/master-thesis-guide.html" class="no-external">
+<div class="quarto-post image-right" data-index="5" data-categories="YmVzdCUyMHByYWN0aWNlcw==" data-listing-date-sort="1730505600000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="471">
+<div class="thumbnail"><a href="../tutorials/master-thesis-guide.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/master-thesis-guide.html" class="no-external">Research paper guidelines</a>
+<a href="../tutorials/master-thesis-guide.html" class="no-external-icon">Research paper guidelines</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/master-thesis-guide.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('YmVzdCUyMHByYWN0aWNlcw=='); return false;">best practices</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/master-thesis-guide.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/master-thesis-guide.html" class="no-external-icon">
 First of all, probably you know but for each of the universities I work with there are some general guidelines
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/master-thesis-guide.html" class="no-external">
+<a href="../tutorials/master-thesis-guide.html" class="no-external-icon">
 <div class="listing-date">
 Nov 2, 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="6" data-categories="R2l0SHViJTJDUiUyQ1plbm9kbw==" data-listing-date-sort="1729209600000" data-listing-file-modified-sort="1792613336510" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="4">
-<div class="thumbnail"><a href="../tutorials/github-r-zenodo.html" class="no-external">
+<div class="quarto-post image-right" data-index="6" data-categories="R2l0SHViJTJDUiUyQ1plbm9kbw==" data-listing-date-sort="1729209600000" data-listing-file-modified-sort="1796749797874" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="4">
+<div class="thumbnail"><a href="../tutorials/github-r-zenodo.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/github-r-zenodo.html" class="no-external">Get started with Github, R and Zenodo</a>
+<a href="../tutorials/github-r-zenodo.html" class="no-external-icon">Get started with Github, R and Zenodo</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/github-r-zenodo.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('R2l0SHVi'); return false;">GitHub</div>
@@ -481,156 +470,151 @@ Nov 2, 2024
 <div class="listing-category" onclick="window.quartoListingCategory('WmVub2Rv'); return false;">Zenodo</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/github-r-zenodo.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/github-r-zenodo.html" class="no-external-icon">
 
 
 <div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/CAH7_1__2Ss" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 
 
 
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/github-r-zenodo.html" class="no-external">
+<a href="../tutorials/github-r-zenodo.html" class="no-external-icon">
 <div class="listing-date">
 Oct 18, 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="7" data-categories="YmVzdCUyMHByYWN0aWNlcw==" data-listing-date-sort="1729209600000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="692">
-<div class="thumbnail"><a href="../tutorials/onboarding-guide.html" class="no-external">
+<div class="quarto-post image-right" data-index="7" data-categories="YmVzdCUyMHByYWN0aWNlcw==" data-listing-date-sort="1729209600000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="696">
+<div class="thumbnail"><a href="../tutorials/onboarding-guide.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/onboarding-guide.html" class="no-external">Onboarding guide</a>
+<a href="../tutorials/onboarding-guide.html" class="no-external-icon">Onboarding guide</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/onboarding-guide.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('YmVzdCUyMHByYWN0aWNlcw=='); return false;">best practices</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/onboarding-guide.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/onboarding-guide.html" class="no-external-icon">
 First of all, welcome!
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/onboarding-guide.html" class="no-external">
+<a href="../tutorials/onboarding-guide.html" class="no-external-icon">
 <div class="listing-date">
 Oct 18, 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="8" data-categories="RGF0YWJyaWNrcw==" data-listing-date-sort="1714608000000" data-listing-file-modified-sort="1792613336510" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
-<div class="thumbnail"><a href="../tutorials/databricks-naming-convention-compute.html" class="no-external">
+<div class="quarto-post image-right" data-index="8" data-categories="RGF0YWJyaWNrcw==" data-listing-date-sort="1714608000000" data-listing-file-modified-sort="1796749797874" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="21">
+<div class="thumbnail"><a href="../tutorials/databricks-naming-convention-compute.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/clipboard-2689299655.png"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/databricks-naming-convention-compute.html" class="no-external">Naming convention within Bovi-Analytics Lab for Databricks compute</a>
+<a href="../tutorials/databricks-naming-convention-compute.html" class="no-external-icon">Naming convention within Bovi-Analytics Lab for Databricks compute</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/databricks-naming-convention-compute.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGF0YWJyaWNrcw=='); return false;">Databricks</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/databricks-naming-convention-compute.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/databricks-naming-convention-compute.html" class="no-external-icon">
 When using compute within Databricks make sure to <strong>tag each compute you create.</strong> This allows to track costs from specific projects.
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/databricks-naming-convention-compute.html" class="no-external">
+<a href="../tutorials/databricks-naming-convention-compute.html" class="no-external-icon">
 <div class="listing-date">
 May 2, 2024
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="9" data-categories="U2xhY2s=" data-listing-date-sort="1699833600000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
-<div class="thumbnail"><a href="../tutorials/tableau.html" class="no-external">
+<div class="quarto-post image-right" data-index="9" data-categories="U2xhY2s=" data-listing-date-sort="1699833600000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="73">
+<div class="thumbnail"><a href="../tutorials/tableau.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/tableau.html" class="no-external">How to get an academic license for Tableau?</a>
+<a href="../tutorials/tableau.html" class="no-external-icon">How to get an academic license for Tableau?</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/tableau.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('U2xhY2s='); return false;">Slack</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/tableau.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/tableau.html" class="no-external-icon">
 Tableau is a powerful data visualization and business intelligence software that allows users to connect, visualize, and share data in a way that facilitates understanding…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/tableau.html" class="no-external">
+<a href="../tutorials/tableau.html" class="no-external-icon">
 <div class="listing-date">
 Nov 13, 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="10" data-categories="RGF0YWJyaWNrcw==" data-listing-date-sort="1699228800000" data-listing-file-modified-sort="1792613336510" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="207">
-<div class="thumbnail"><a href="../tutorials/databricks.html" class="no-external">
+<div class="quarto-post image-right" data-index="10" data-categories="RGF0YWJyaWNrcw==" data-listing-date-sort="1699228800000" data-listing-file-modified-sort="1796749797874" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="207">
+<div class="thumbnail"><a href="../tutorials/databricks.html" class="no-external-icon">
 
 <p class="card-img-top"><img loading='lazy' src="images/Login1-01.jpg"  class="thumbnail-image card-img"/></p>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/databricks.html" class="no-external">Get started with Databricks</a>
+<a href="../tutorials/databricks.html" class="no-external-icon">Get started with Databricks</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/databricks.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('RGF0YWJyaWNrcw=='); return false;">Databricks</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/databricks.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/databricks.html" class="no-external-icon">
 Databricks is a unified data analytics and machine learning platform that is designed to simplify and accelerate data-driven decision-making for organizations. It was…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/databricks.html" class="no-external">
+<a href="../tutorials/databricks.html" class="no-external-icon">
 <div class="listing-date">
 Nov 6, 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="11" data-categories="QmVzdCUyMHByYWN0aWNlJTJDUiUyQ1NjYWxhJTJDUHl0aG9u" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1792613336510" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="736">
-<div class="thumbnail"><a href="../tutorials/general-naming-convention.html" class="no-external">
+<div class="quarto-post image-right" data-index="11" data-categories="QmVzdCUyMHByYWN0aWNlJTJDUiUyQ1NjYWxhJTJDUHl0aG9u" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1796749797874" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="736">
+<div class="thumbnail"><a href="../tutorials/general-naming-convention.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/general-naming-convention.html" class="no-external">Naming conventions</a>
+<a href="../tutorials/general-naming-convention.html" class="no-external-icon">Naming conventions</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/general-naming-convention.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('QmVzdCUyMHByYWN0aWNl'); return false;">Best practice</div>
@@ -642,31 +626,30 @@ Nov 6, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">Python</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/general-naming-convention.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/general-naming-convention.html" class="no-external-icon">
 Naming conventions are essential for writing clean, readable, and maintainable code. They serve as guidelines for naming variables, functions, classes, and other identifiers…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/general-naming-convention.html" class="no-external">
+<a href="../tutorials/general-naming-convention.html" class="no-external-icon">
 <div class="listing-date">
 Aug 2, 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="12" data-categories="QmVzdCUyMHByYWN0aWNlJTJDUHl0aG9u" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="395">
-<div class="thumbnail"><a href="../tutorials/python-naming-convention.html" class="no-external">
+<div class="quarto-post image-right" data-index="12" data-categories="QmVzdCUyMHByYWN0aWNlJTJDUHl0aG9u" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="395">
+<div class="thumbnail"><a href="../tutorials/python-naming-convention.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/python-naming-convention.html" class="no-external">Python naming convention</a>
+<a href="../tutorials/python-naming-convention.html" class="no-external-icon">Python naming convention</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/python-naming-convention.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('QmVzdCUyMHByYWN0aWNl'); return false;">Best practice</div>
@@ -674,31 +657,30 @@ Aug 2, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('UHl0aG9u'); return false;">Python</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/python-naming-convention.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/python-naming-convention.html" class="no-external-icon">
 Yes, Python has well-established naming conventions outlined in PEP 8 (Python Enhancement Proposal 8). Following PEP 8 is highly recommended as it improves code readability…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/python-naming-convention.html" class="no-external">
+<a href="../tutorials/python-naming-convention.html" class="no-external-icon">
 <div class="listing-date">
 Aug 2, 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="13" data-categories="QmVzdCUyMHByYWN0aWNlJTJDUg==" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="368">
-<div class="thumbnail"><a href="../tutorials/r-naming-convention.html" class="no-external">
+<div class="quarto-post image-right" data-index="13" data-categories="QmVzdCUyMHByYWN0aWNlJTJDUg==" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="368">
+<div class="thumbnail"><a href="../tutorials/r-naming-convention.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/r-naming-convention.html" class="no-external">R naming convention</a>
+<a href="../tutorials/r-naming-convention.html" class="no-external-icon">R naming convention</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/r-naming-convention.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('QmVzdCUyMHByYWN0aWNl'); return false;">Best practice</div>
@@ -706,31 +688,30 @@ Aug 2, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/r-naming-convention.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/r-naming-convention.html" class="no-external-icon">
 In R, following consistent naming conventions is crucial for writing clean and readable code. While R doesn’t have strict guidelines like some other languages, there are…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/r-naming-convention.html" class="no-external">
+<a href="../tutorials/r-naming-convention.html" class="no-external-icon">
 <div class="listing-date">
 Aug 2, 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="14" data-categories="QmVzdCUyMHByYWN0aWNlJTJDU2NhbGE=" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="429">
-<div class="thumbnail"><a href="../tutorials/scala-naming-convention.html" class="no-external">
+<div class="quarto-post image-right" data-index="14" data-categories="QmVzdCUyMHByYWN0aWNlJTJDU2NhbGE=" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="429">
+<div class="thumbnail"><a href="../tutorials/scala-naming-convention.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/scala-naming-convention.html" class="no-external">Scala naming convention</a>
+<a href="../tutorials/scala-naming-convention.html" class="no-external-icon">Scala naming convention</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/scala-naming-convention.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('QmVzdCUyMHByYWN0aWNl'); return false;">Best practice</div>
@@ -738,42 +719,43 @@ Aug 2, 2023
 <div class="listing-category" onclick="window.quartoListingCategory('U2NhbGE='); return false;">Scala</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/scala-naming-convention.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/scala-naming-convention.html" class="no-external-icon">
 Scala also follows certain naming conventions that help maintain consistency and improve code readability. Here are some recommendations for Scala naming conventions:
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/scala-naming-convention.html" class="no-external">
+<a href="../tutorials/scala-naming-convention.html" class="no-external-icon">
 <div class="listing-date">
 Aug 2, 2023
 </div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="15" data-categories="U2xhY2s=" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1792613336512" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="452">
-<div class="thumbnail"><a href="../tutorials/slack.html" class="no-external">
+<div class="quarto-post image-right" data-index="15" data-categories="U2xhY2s=" data-listing-date-sort="1690934400000" data-listing-file-modified-sort="1796749797877" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="452">
+<div class="thumbnail"><a href="../tutorials/slack.html" class="no-external-icon" aria-hidden="true" tabindex="-1">
 
 <div class="listing-item-img-placeholder card-img-top" >&nbsp;</div>
 
 </a></div>
 <div class="body">
 <h3 class="no-anchor listing-title">
-<a href="../tutorials/slack.html" class="no-external">What is Slack, and why Slack?</a>
+<a href="../tutorials/slack.html" class="no-external-icon">What is Slack, and why Slack?</a>
 </h3>
-<div class="listing-subtitle">
-<a href="../tutorials/slack.html" class="no-external"></a>
-</div>
 <div class="listing-categories">
 
 <div class="listing-category" onclick="window.quartoListingCategory('U2xhY2s='); return false;">Slack</div>
 
 </div>
-<div class="delink listing-description"><a href="../tutorials/slack.html" class="no-external">
+<div class="listing-description">
+<a href="../tutorials/slack.html" class="no-external-icon">
 Slack is a cloud-based collaboration and communication platform designed for teams and businesses. It is primarily used for workplace communication, enabling teams to…
-</a></div>
+</a>
+</div>
 </div>
 <div class="metadata">
-<a href="../tutorials/slack.html" class="no-external">
+<a href="../tutorials/slack.html" class="no-external-icon">
 <div class="listing-date">
 Aug 2, 2023
 </div>
@@ -861,7 +843,8 @@ Aug 2, 2023
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -870,8 +853,69 @@ Aug 2, 2023
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -885,6 +929,7 @@ Aug 2, 2023
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1047,44 +1092,54 @@ Aug 2, 2023
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1182,6 +1237,9 @@ Aug 2, 2023
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
